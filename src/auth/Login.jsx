@@ -5,3 +5,10 @@ export default function Login() {
     <div>Login</div>
   )
 }
+import React from 'react'
+
+export default function Login() {
+  return (
+    <div>Login</div>
+  )
+}

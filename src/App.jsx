@@ -1,9 +1,26 @@
 import React from 'react'
+import Header from './components/Header'
+import Footer from './components/Footer'
+import { Route, Routes } from 'react-router-dom'
+import Home from './pages/Home';
+import Login from './auth/Login';
+import Sign from './auth/Sign';
 
 export default function App() {
   return (
     <React.Fragment>
-      Salom Dunyo
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<Home />} />
+        <Route path="/blog" element={<Home />} />
+        <Route path="/contact" element={<Home />} />
+        <Route path="/event" element={<Home />} />
+        <Route path="/course" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Sign />} />
+      </Routes>
+      <Footer />
     </React.Fragment>
-  )
+  );
 }
