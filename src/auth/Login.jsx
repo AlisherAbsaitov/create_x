@@ -1,13 +1,7 @@
-import React from 'react'
-// Umar
-export default function Login() {
-  return (
-    <div>Login</div>
-  )
-}
+
 import React from 'react'
 
-export default function Login() {
+export default function LoginUser() {
   return (
     <div>Login</div>
   )
