@@ -38,7 +38,7 @@ export default function SigUp() {
             className="w-[400px] bg-white flex flex-col rounded-[14px] gap-[20px] px-[10px] py-[20px]"
           >
             <label className="gap-[5px] flex flex-col text-[15px] relative">
-              Name:
+              Namee:
               <input
                 {...register("user_name", {
                   required: "First Name cannot be empty",
