@@ -155,9 +155,11 @@ export default function About() {
           <button className="bg-red-500 text-white px-6 py-3 rounded-r-md">
             Subscribe
           </button>
+          <p>assalomu aleykum bratim</p>
         </div>
       </section>
     </div>
+
   );
 }
 
